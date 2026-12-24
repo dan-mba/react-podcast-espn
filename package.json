@@ -21,13 +21,13 @@
     ">2%"
   ],
   "devDependencies": {
-    "@eslint-react/eslint-plugin": "^5.30.9",
+    "@eslint-react/eslint-plugin": "^5.30.10",
     "@eslint/js": "^10.0.1",
     "@vitejs/plugin-react": "^6.4.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "globals": "^17.15.1",
     "vite": "^8.4.5",
     "vite-plugin-minify": "^4.0.0"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
