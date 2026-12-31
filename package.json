@@ -26,7 +26,7 @@
     "@vitejs/plugin-react": "^6.4.0",
     "eslint": "^10.17.0",
     "globals": "^17.15.1",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vite-plugin-minify": "^4.0.0"
   },
   "packageManager": "pnpm@12.30.1"
